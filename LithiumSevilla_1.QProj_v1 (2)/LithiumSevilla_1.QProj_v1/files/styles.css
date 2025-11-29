@@ -1,0 +1,82 @@
+/* ------------------------------------------------
+   GLOBAL STYLES
+-------------------------------------------------- */
+body {
+    background-color: #ffffff;
+    margin: 0;
+    font-family: system-ui, sans-serif;
+}
+
+/* ------------------------------------------------
+   NAVIGATION STYLES
+-------------------------------------------------- */
+nav a:link,
+nav a:visited {
+    color: yellow;
+    background-color: #e8a541;
+    border: 2px solid black;
+    padding: 10px 20px;
+    margin-right: 5px;
+    text-decoration: none;
+    transition: color 1s, background-color 1s;
+}
+
+nav a:hover,
+nav a:active {
+    color: #e8a541;
+    background-color: #f26e2c;
+}
+
+/* ------------------------------------------------
+   HEADERS & TITLES
+-------------------------------------------------- */
+.H {
+    font-family: system-ui, sans-serif;
+    font-weight: bold;
+    text-decoration: overline;
+    margin-top: 30px;
+}
+
+/* ------------------------------------------------
+   BORDERED PARAGRAPHS
+-------------------------------------------------- */
+.B {
+    font-family: Arial, Helvetica, sans-serif;
+    border: 5px solid black;
+    padding: 20px;
+    background-color: #5ea15c;
+    outline: 5px dashed black;
+    transition: transform 1s;
+    margin: 20px 0;
+}
+
+.B:hover {
+    transform: skewX(5deg);
+}
+
+/* ------------------------------------------------
+   TEAM IMAGE
+-------------------------------------------------- */
+#team {
+    border: 5px solid black;
+    outline: 5px dashed black;
+    max-width: 300px;
+    display: block;
+    margin: 20px auto;
+    transition: transform 3s;
+}
+
+#team:hover {
+    transform: rotate(360deg);
+}
+
+/* ------------------------------------------------
+   FOOTER
+-------------------------------------------------- */
+footer {
+    background-color: #5ea15c;
+    padding: 20px;
+    text-align: center;
+    border-top: 5px dotted black;
+    margin-top: 40px;
+}
